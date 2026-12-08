@@ -7,6 +7,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 | 1 | A | `d981c3f` | Hỏi trước (Manual) | `src/filters.js` | tests 14, pass 7, fail 7 | Giữ | Diff chỉ thêm thân hàm `filterByStatus` ở `src/filters.js`; 3 test phần A qua; thử `' Done '` ra T3, `done: 'false'` là đang làm |
 | 2 | B | `ffd4d1f` | Hỏi trước (Manual) | `src/report.js` | tests 14, pass 9, fail 5 | Giữ | Diff chỉ thêm thân hàm `countOverdueByAssignee` ở `src/report.js`; 2 test phần B qua; thử `00:30` 08/12 ra `{ Nam: 2, Linh: 1, 'Chưa giao': 1 }` và ném lỗi `Thời điểm không hợp lệ` khi `now` không hợp lệ |
 | 3 | C | `eb9c079` | Hỏi trước (Manual) | `src/tasks.js` | tests 14, pass 12, fail 2 | Giữ | Diff chỉ thêm thân hàm `renameTask` ở `src/tasks.js`; 3 test phần C qua; thử `'   '` và 61 ký tự ném đúng thông báo lỗi, danh sách gốc giữ nguyên |
+| - | D | `e53acde` | Không dùng agent | `src/tabs.js` | tests 14, pass 14, fail 0 | Giữ | Tự viết hàm `renderTabs` trong `src/tabs.js`; cả 14 test đều qua; thử `'ACTIVE'` ra `Tất cả (6) · [Đang làm (5)] · Đã xong (1)` |
 
 ## Yêu cầu đã gửi
 
